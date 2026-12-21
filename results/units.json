@@ -1,0 +1,212 @@
+[
+  {
+    "unit": 0,
+    "rule": "hypothesis:the OR premise:a",
+    "fit_iou": 0.3429470372312533,
+    "heldout_iou": 0.35200845665961944,
+    "always_on_iou": 0.363
+  },
+  {
+    "unit": 6,
+    "rule": "hypothesis:the AND NOT shared:on",
+    "fit_iou": 0.20540540540540542,
+    "heldout_iou": 0.210752688172043,
+    "always_on_iou": 0.186
+  },
+  {
+    "unit": 8,
+    "rule": "hypothesis:for OR hypothesis:to",
+    "fit_iou": 0.28169014084507044,
+    "heldout_iou": 0.27717391304347827,
+    "always_on_iou": 0.11
+  },
+  {
+    "unit": 15,
+    "rule": "hypothesis:sitting AND NOT premise:sitting",
+    "fit_iou": 0.2127659574468085,
+    "heldout_iou": 0.22666666666666666,
+    "always_on_iou": 0.07
+  },
+  {
+    "unit": 16,
+    "rule": "premise:a OR premise:two",
+    "fit_iou": 0.41291688724192693,
+    "heldout_iou": 0.4190782422293676,
+    "always_on_iou": 0.428
+  },
+  {
+    "unit": 70,
+    "rule": "hypothesis:in OR hypothesis:sitting",
+    "fit_iou": 0.15206611570247933,
+    "heldout_iou": 0.13175675675675674,
+    "always_on_iou": 0.128
+  },
+  {
+    "unit": 71,
+    "rule": "hypothesis:the OR premise:a",
+    "fit_iou": 0.3808532778355879,
+    "heldout_iou": 0.3792016806722689,
+    "always_on_iou": 0.397
+  },
+  {
+    "unit": 89,
+    "rule": "premise:in OR premise:on",
+    "fit_iou": 0.25301204819277107,
+    "heldout_iou": 0.22346368715083798,
+    "always_on_iou": 0.234
+  },
+  {
+    "unit": 98,
+    "rule": "premise:walking OR hypothesis:playing",
+    "fit_iou": 0.12804878048780488,
+    "heldout_iou": 0.10457516339869281,
+    "always_on_iou": 0.076
+  },
+  {
+    "unit": 99,
+    "rule": "shared:a AND premise:blue",
+    "fit_iou": 0.14285714285714285,
+    "heldout_iou": 0.11214953271028037,
+    "always_on_iou": 0.065
+  },
+  {
+    "unit": 128,
+    "rule": "hypothesis:the OR premise:a",
+    "fit_iou": 0.30441640378548895,
+    "heldout_iou": 0.291932059447983,
+    "always_on_iou": 0.301
+  },
+  {
+    "unit": 133,
+    "rule": "hypothesis:at OR hypothesis:in",
+    "fit_iou": 0.12478920741989882,
+    "heldout_iou": 0.13090909090909092,
+    "always_on_iou": 0.063
+  },
+  {
+    "unit": 134,
+    "rule": "hypothesis:the OR hypothesis:on",
+    "fit_iou": 0.19822222222222222,
+    "heldout_iou": 0.1706422018348624,
+    "always_on_iou": 0.176
+  },
+  {
+    "unit": 157,
+    "rule": "hypothesis:to OR hypothesis:for",
+    "fit_iou": 0.16626506024096385,
+    "heldout_iou": 0.1837837837837838,
+    "always_on_iou": 0.094
+  },
+  {
+    "unit": 173,
+    "rule": "hypothesis:the OR hypothesis:a",
+    "fit_iou": 0.17567567567567569,
+    "heldout_iou": 0.17272727272727273,
+    "always_on_iou": 0.172
+  },
+  {
+    "unit": 203,
+    "rule": "hypothesis:on OR premise:water",
+    "fit_iou": 0.13765182186234817,
+    "heldout_iou": 0.1245136186770428,
+    "always_on_iou": 0.139
+  },
+  {
+    "unit": 213,
+    "rule": "hypothesis:at OR hypothesis:in",
+    "fit_iou": 0.10645724258289703,
+    "heldout_iou": 0.09782608695652174,
+    "always_on_iou": 0.055
+  },
+  {
+    "unit": 238,
+    "rule": "hypothesis:in OR hypothesis:sitting",
+    "fit_iou": 0.086,
+    "heldout_iou": 0.08163265306122448,
+    "always_on_iou": 0.058
+  },
+  {
+    "unit": 257,
+    "rule": "shared:in OR hypothesis:and",
+    "fit_iou": 0.14785992217898833,
+    "heldout_iou": 0.1148936170212766,
+    "always_on_iou": 0.107
+  },
+  {
+    "unit": 262,
+    "rule": "hypothesis:man AND NOT premise:shirt",
+    "fit_iou": 0.09873417721518987,
+    "heldout_iou": 0.08888888888888889,
+    "always_on_iou": 0.047
+  },
+  {
+    "unit": 265,
+    "rule": "premise:a AND NOT hypothesis:in",
+    "fit_iou": 0.3087855297157623,
+    "heldout_iou": 0.293213828425096,
+    "always_on_iou": 0.303
+  },
+  {
+    "unit": 270,
+    "rule": "hypothesis:a OR hypothesis:the",
+    "fit_iou": 0.3088888888888889,
+    "heldout_iou": 0.3075196408529742,
+    "always_on_iou": 0.305
+  },
+  {
+    "unit": 280,
+    "rule": "premise:a AND NOT hypothesis:for",
+    "fit_iou": 0.4416761041902605,
+    "heldout_iou": 0.4428251121076233,
+    "always_on_iou": 0.462
+  },
+  {
+    "unit": 283,
+    "rule": "hypothesis:a AND NOT premise:on",
+    "fit_iou": 0.2212475633528265,
+    "heldout_iou": 0.1907514450867052,
+    "always_on_iou": 0.175
+  },
+  {
+    "unit": 284,
+    "rule": "hypothesis:people OR hypothesis:there",
+    "fit_iou": 0.18712273641851107,
+    "heldout_iou": 0.14345991561181434,
+    "always_on_iou": 0.121
+  },
+  {
+    "unit": 302,
+    "rule": "hypothesis:for OR hypothesis:to",
+    "fit_iou": 0.2736625514403292,
+    "heldout_iou": 0.248868778280543,
+    "always_on_iou": 0.151
+  },
+  {
+    "unit": 362,
+    "rule": "hypothesis:outside OR hypothesis:person",
+    "fit_iou": 0.15614617940199335,
+    "heldout_iou": 0.14965986394557823,
+    "always_on_iou": 0.098
+  },
+  {
+    "unit": 375,
+    "rule": "shared:is OR shared:in",
+    "fit_iou": 0.1263823064770932,
+    "heldout_iou": 0.09037900874635568,
+    "always_on_iou": 0.103
+  },
+  {
+    "unit": 380,
+    "rule": "premise:walking OR hypothesis:wearing",
+    "fit_iou": 0.10077519379844961,
+    "heldout_iou": 0.12408759124087591,
+    "always_on_iou": 0.074
+  },
+  {
+    "unit": 382,
+    "rule": "hypothesis:the OR premise:a",
+    "fit_iou": 0.402088772845953,
+    "heldout_iou": 0.41139240506329117,
+    "always_on_iou": 0.422
+  }
+]
