@@ -1,0 +1,4 @@
+torch==2.7.1
+transformers==4.53.3
+pyarrow==27.0.0
+numpy==2.3.5
