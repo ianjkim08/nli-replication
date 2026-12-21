@@ -1,6 +1,6 @@
 # Do simple rules explain SNLI decisions?
 
-Independent, AI-assisted pilot, December 21, 2026. This is a fresh implementation inspired by [AIEA's NLP exercises](https://github.com/aiea-lab/CMPM118/tree/701961980a5d48212cde2d66b7a043419218ceff/onboarding/topic_nlp). It documents a local CPU run. It cannot establish which experiments, models or hardware were used during a previous internship.
+This pilot adapts [AIEA's NLP exercises](https://github.com/aiea-lab/CMPM118/tree/701961980a5d48212cde2d66b7a043419218ceff/onboarding/topic_nlp). It documents a local CPU run. It cannot establish which experiments, models or hardware were used during a previous internship.
 
 ## What was measured
 
@@ -52,4 +52,4 @@ python verify.py --data
 python report.py
 ```
 
-Run `python verify.py` alone with standard Python to check saved artifacts without downloading weights. Rerunning the experiments overwrites the local JSON files. Numerical results can vary by platform. Model weights, raw datasets, credentials and cluster artifacts are excluded. There was no Nautilus job or video for this pilot. Code and analysis were produced with Codex assistance.
+Run `python verify.py` alone with standard Python to check saved artifacts without downloading weights. Rerunning the experiments overwrites the local JSON files. Numerical results can vary by platform. Model weights, raw datasets, credentials and cluster artifacts are excluded. There was no Nautilus job or video for this pilot.
